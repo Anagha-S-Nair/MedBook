@@ -241,3 +241,28 @@
 .msg-banner { padding: 12px; border-radius: 8px; margin-bottom: 20px; font-size: 14px; }
 .msg-banner.error { background: #fee2e2; color: #991b1b; }
 .msg-banner.success { background: #dcfce7; color: #166534; }
+
+/* ===== ENABLE PAGE SCROLLING (ADD ONLY) ===== */
+
+/* Prevent body scroll conflict */
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Keep sidebar fixed and enable main content scrolling */
+.doc-main {
+    height: 100vh;
+    overflow-y: auto;     /* ✅ vertical scrolling */
+    overflow-x: hidden;
+}
+
+/* Optional: smooth scrolling */
+.doc-main {
+    scroll-behavior: smooth;
+}
+
+/* Extra space at bottom so last content is visible */
+.content-area {
+    padding-bottom: 40px;
+}

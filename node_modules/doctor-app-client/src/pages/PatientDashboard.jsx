@@ -142,8 +142,8 @@ export default function PatientDashboardV2() {
       <div className="content-wrap">
         {/* NAV */}
         <aside className="side-nav">
-          <button onClick={() => setTab("home")} className={tab==="home"?"active":""}><HomeIcon/>Dashboard</button>
-          <button onClick={() => setTab("profile")} className={tab==="profile"?"active":""}><UserIcon/>Profile</button>
+          {/* <button onClick={() => setTab("home")} className={tab==="home"?"active":""}><HomeIcon/>Dashboard</button>
+          <button onClick={() => setTab("profile")} className={tab==="profile"?"active":""}><UserIcon/>Profile</button> */}
         </aside>
 
         {/* MAIN */}

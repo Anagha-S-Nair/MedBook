@@ -446,3 +446,30 @@ body {
         padding: 10px;
     }
 }
+
+/* ================================================= */
+/* ADD ONLY — BOOKING PAGE SCROLLING FIX */
+/* ================================================= */
+
+/* Allow full page scrolling */
+html, body {
+    height: auto;
+    min-height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Allow booking wrapper to grow beyond viewport */
+.booking-wrapper {
+    height: auto;
+}
+
+/* Ensure main card does not block scroll */
+.booking-content-card {
+    height: auto;
+}
+
+/* Safety padding so bottom content is reachable */
+.booking-wrapper {
+    padding-bottom: 40px;
+}
